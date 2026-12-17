@@ -14,14 +14,6 @@ Students cram because plain to-do lists and calendars do not know that a weak, h
 - Export to calendar (.ics), JSON backup/import
 - Installable PWA, works offline, data stays in your browser
 
-## Run locally
-No build step. `npx serve .` or open `index.html` through any static server.
-
-## Deploy (Vercel)
-1. Push this folder to GitHub (`studyradar`).
-2. vercel.com → Add New Project → import the repo.
-3. Framework Preset: **Other**. Build command: empty. Output directory: empty (root).
-4. Deploy.
 
 ## Stack
 Vanilla HTML, CSS, JavaScript. No dependencies.
