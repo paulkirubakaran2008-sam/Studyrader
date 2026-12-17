@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>StudyRadar – exam planner that replans when you slip</title>
+<meta name="description" content="Turn subjects, units and exam dates into a daily study and revision schedule. Missed a day? Replan in one tap.">
+<meta name="theme-color" content="#0c2a2a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><img src="icon.svg" alt="" width="28" height="28"><h1>StudyRadar</h1></header>
+<main id="view" tabindex="-1"></main>
+<nav id="tabs" aria-label="Sections">
+  <button data-tab="today" aria-current="page"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>Today</button>
+  <button data-tab="plan"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Plan</button>
+  <button data-tab="subjects"><svg viewBox="0 0 24 24"><path d="M5 5h14M5 12h14M5 19h9"/></svg>Subjects</button>
+</nav>
+<div id="toast" role="status" aria-live="polite"><span id="tmsg"></span><button id="tundo" hidden>Undo</button></div>
+<script src="app.js"></script>
+</body>
+</html>
